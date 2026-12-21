@@ -65,12 +65,12 @@
     "ember-truth-helpers": "1.2.0",
     "ember-validations": "2.0.0-alpha.4",
     "express": "^4.8.5",
-    "glob": "^7.0.0",
+    "glob": "^15.0.9",
     "hospitalrun-dblisteners": "0.9.2",
     "hospitalrun-server-routes": "0.9.5",
     "loader.js": "^4.0.2",
     "nano": "6.2.0",
-    "request": "2.72.0"
+    "request": "2.88.2"
   },
   "dependencies": {
     "ember-radio-buttons": "^4.0.1",
